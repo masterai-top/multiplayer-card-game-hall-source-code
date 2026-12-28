@@ -67,3 +67,9 @@
 ## 語言版本
 
 - [简体中文](README.md) · [English](README.en.md)
+
+  
+## 联系方式
+Telegram： @xuzongbin001
+邮箱： masterai918@gmail.com
+如果该项目对您有参考价值，欢迎星并关注后续更新。
