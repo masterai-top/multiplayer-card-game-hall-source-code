@@ -26,11 +26,12 @@
 
 ![多人棋牌游戏项目界面截图 07](docs/assets/Screenshots/77777.png)
 
-![多人棋牌游戏项目界面截图 08](docs/assets/Screenshots/88888.png)
+
 
 ![多人棋牌游戏项目界面截图 09](docs/assets/Screenshots/9001.png)
 
 ![多人棋牌游戏项目界面截图 10](docs/assets/Screenshots/9999.png)
+
 
 ## 技术组成
 
@@ -67,3 +68,9 @@
 ## 语言版本
 
 - [繁體中文](README.zh-TW.md) · [English](README.en.md)
+
+
+## 联系方式
+Telegram： @xuzongbin001
+邮箱： masterai918@gmail.com
+如果该项目对您有参考价值，欢迎星并关注后续更新。
